@@ -108,3 +108,7 @@ python -m evals.run              # run the evaluation
 Same-provider generate-and-judge (`gpt-4o` judging `gpt-4o-mini`) reduces but does not eliminate self-preference bias. A cross-provider judge is a supported configuration through `JUDGE_MODEL` and a natural next step.
 
 No fabricated metrics, clients, or history. Every figure here is produced by a committed report in `evals/reports/` and is reproducible from the commands above.
+
+## Licence
+
+Released under the [MIT License](LICENSE).
