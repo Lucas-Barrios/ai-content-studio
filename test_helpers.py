@@ -154,7 +154,7 @@ def test_generation_service_helpers() -> None:
     assert build_source_files([doc], "primary")[0].filename == "brand.md"
     assert safe_upload_name("../brief.md") == "brief.md"
 
-    uploaded = save_uploads([("brief.md", b"hello", "text/markdown")], "/private/tmp/helper-upload-test")
+    uploaded = save_uploads([("brief.md", b"hello", "text/markdown")], str(Path(tempfile.gettempdir()) / "helper-upload-test"))
     assert uploaded[0].name == "brief.md"
     assert uploaded[0].size == 5
 
